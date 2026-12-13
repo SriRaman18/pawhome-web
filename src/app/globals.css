@@ -1,0 +1,32 @@
+/* Global styles live in the MUI theme (src/theme/theme.ts) and CssBaseline.
+   Only browser-level rules that MUI doesn't cover go here. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* "Skip to main content": off screen until focused with the keyboard, then shown
+   top-left above the sticky header. Colours: terracotta-hover on white (AA). */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2000;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #9c4930;
+  font: 600 15px/20px var(--font-inter), system-ui, sans-serif;
+  text-decoration: none;
+  border: 2px solid #b5583a;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
